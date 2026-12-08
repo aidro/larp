@@ -1,0 +1,31 @@
+[package]
+name = "xtask"
+description = "Fork maintenance: the agent loop, its guard, and commit/branch checks."
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-or-later"
+publish = false
+
+# Its own workspace: larp's root workspace lists only crates/* and apps/*, and
+# this crate stays out of it so the layer's build and lockfile are unchanged.
+[workspace]
+
+[dependencies]
+anyhow = "1.0.104"
+clap = { version = "4.6.9", features = ["derive"] }
+walkdir = "2.5.1"
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.2.2"
+serde_json = "1.0.145"
+blake3 = "1.8.7"
+
+[dev-dependencies]
+tempfile = "3.27.0"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }

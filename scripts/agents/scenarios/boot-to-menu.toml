@@ -1,0 +1,12 @@
+# Boot: start the title and run until the first rendered frame (or the limit).
+# Switches only; paths come from station.toml.
+name = "boot-to-menu"
+kind = "boot"
+seconds = 120
+
+[env]
+LARP_RESOLUTION = "1080p"
+LARP_UPSCALER = "dlss"
+LARP_UPSCALER_SCALE = "performance"
+LARP_FRAME_RATE = "60"
+LARP_FRAME_GENERATION = "off"

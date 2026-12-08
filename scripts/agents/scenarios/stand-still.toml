@@ -1,0 +1,14 @@
+# StandStill: run the title for the full time and measure the frame times.
+# Switches only; paths come from station.toml. The first run after a new
+# build compiles pipelines while input is held; the frame times then are the
+# hold's, so compare runs on a warm pipeline cache.
+name = "stand-still"
+kind = "stand-still"
+seconds = 90
+
+[env]
+LARP_RESOLUTION = "1080p"
+LARP_UPSCALER = "dlss"
+LARP_UPSCALER_SCALE = "performance"
+LARP_FRAME_RATE = "60"
+LARP_FRAME_GENERATION = "off"

@@ -1,3 +1,8 @@
 /target
 **/*.rs.bk
 
+
+# The fork's agent tooling: its build, this PC's station file and run output.
+/xtask/target/
+/station.toml
+/agent-runs/
