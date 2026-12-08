@@ -4,7 +4,9 @@ on:
   push:
     branches: [main, amd-test, linux-test]
   pull_request:
-    branches: [main, amd-test, linux-test]
+    # agents/next and staging: the fork's agent loop (CLAUDE.md); its merge
+    # script waits for this CI.
+    branches: [main, amd-test, linux-test, agents/next, staging]
   merge_group:
     branches: [main]
 
